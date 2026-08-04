@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/alpinejs" defer></script>
+    <script src="./node_modules/sortablejs/Sortable.min.js"></script>
+  </head>
+  <body>
+    <!-- Upper quote div -->
+    <div class="bg-green-50 border-green-200"></div>
+    <div class="bg-blue-500 text-white p-2 text-center">
+      Overcoming procrastination starts with taking a small step, ignoring
+      excuses, and acting now
+    </div>
+
+    <!-- h1 and para -->
+    <div class="w-[400px] mx-auto my-[50px]">
+      <h1 class="font-bold">
+        Manage your tasks<span class="font-bold text-[#2E3342]">
+          @Swapnil
+        </span>
+      </h1>
+      <p class="mt-1">Add your tasks and organize them quickly..</p>
+
+      <!-- input and button -->
+      <div id="add-task-container" class="hidden flex flex-col gap-3 mt-2">
+        <div class="flex gap-2">
+          <input
+            id="task"
+            type="text"
+            placeholder="e.g. Learn javascript"
+            class="w-[85%] p-2 rounded-xl border border-1 border-gray-400 focus:outline-none focus:ring-3 focus:ring-blue-100"
+          />
+          <input
+            id="due-date"
+            type="datetime-local"
+            class="w-[9%] p-2 rounded-xl border border-1 border-gray-400 focus:outline-none focus:ring-3 focus:ring-blue-100"
+          />
+        </div>
+        <button
+          id="add-task-button"
+          class="cursor-pointer rounded-lg text-white font-semibold bg-black py-2.5 w-[105px]"
+        >
+          Add task
+        </button>
+      </div>
+
+      <!-- tasks div -->
+      <div id="todo-container" class="w-[400px] p-4 mt-6 rounded-xl">
+        <!-- <p>Learn tailwind and media queries</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam.</p>  -->
+
+        <!-- done and delete icons -->
+
+        <!-- <div  class="flex gap-4 mt-2">
+          <button
+            class="flex gap-2 items-center cursor-pointer hover:text-green-500"
+          > 
+             <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-check2-circle"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0"
+              />
+              <path
+                d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0z"
+              />
+            </svg>
+            Mark as done
+          </button>
+          <button
+            class="flex gap-2 items-center cursor-pointer hover:text-red-400"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-trash3"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"
+              />
+            </svg>
+            Delete
+          </button>
+        </div>
+      </div> -->
+      </div>
+
+      <button>
+        <svg
+          id="add-task"
+          class="fixed bottom-10 right-10 cursor-pointer"
+          xmlns="http://www.w3.org/2000/svg"
+          width="50"
+          height="50"
+          fill="currentColor"
+          class="bi bi-plus-circle-fill"
+          viewBox="0 0 16 16"
+        >
+          <path
+            d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z"
+          />
+        </svg>
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
